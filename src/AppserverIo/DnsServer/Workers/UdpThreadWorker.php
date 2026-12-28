@@ -81,7 +81,7 @@ class UdpThreadWorker extends ThreadWorker
                 }
             }
 
-        } catch (\Exception $e) {
+        } catch (\Throwable $e) {
             $serverContext->getLogger()->error($e->__toString());
         }
 

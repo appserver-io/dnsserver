@@ -104,7 +104,7 @@ class DnsConnectionHandler implements ConnectionHandlerInterface
      *
      * @return void
      */
-    public function init(ServerContextInterface $serverContext, array $params = null)
+    public function init(ServerContextInterface $serverContext, ?array $params = null)
     {
 
         $this->serverContext = $serverContext;
@@ -259,7 +259,7 @@ class DnsConnectionHandler implements ConnectionHandlerInterface
             // send the response back to the client
             $this->sendResponse();
 
-        } catch (\Exception $e) {
+        } catch (\Throwable $e) {
             $this->getServerContext()->getLogger()->error($e->__toString());
         }
     }

@@ -45,6 +45,13 @@ class CoreModule implements DnsModuleInterface, ModuleConfigurationAwareInterfac
 {
 
     /**
+     * The stackable resolver.
+     *
+     * @var mixed
+     */
+    protected $stackableResolver;
+
+    /**
      * The key for the param containing the name of the resolver factory.
      *
      * @var string

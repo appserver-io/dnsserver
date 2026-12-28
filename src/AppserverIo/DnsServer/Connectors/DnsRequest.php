@@ -374,4 +374,24 @@ class DnsRequest implements DnsRequestInterface
     {
         return fwrite($this->getBodyStream(), $content);
     }
+
+    /**
+     * Excludes the body stream, as each thread needs a stream of its own.
+     *
+     * @return array The names of the members to pass to another thread
+     */
+    public function __sleep()
+    {
+        return array_keys(array_diff_key(get_object_vars($this), array('bodyStream' => true)));
+    }
+
+    /**
+     * Creates a new body stream.
+     *
+     * @return void
+     */
+    public function __wakeup()
+    {
+        $this->resetBodyStream();
+    }
 }

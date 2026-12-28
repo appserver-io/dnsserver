@@ -9,7 +9,8 @@
 		"server",
 		"dns-server"
 	],
-	"authors" : [{
+	"authors" : [
+		{
 			"name" : "Tim Wagner",
 			"email" : "tw@appserver.io",
 			"homepage" : "http://www.appserver.io",
@@ -17,18 +18,14 @@
 		}
 	],
 	"require" : {
-		"php" : ">=5.4.0",
-		"monolog/monolog" : "1.10.*",
-		"rhumsaa/uuid" : "~2.8",
+		"php" : ">=8.2",
+		"monolog/monolog" : "^3.0",
+		"ramsey/uuid" : "^4.7",
 		"psr/log" : "*",
-		"appserver-io/server" : "~10.0",
-		"appserver-io/logger" : "~2.0",
-		"appserver-io-psr/socket" : "~1.0",
-		"appserver-io/concurrency" : "~0.1"
-	},
-	"require-dev" : {
-		"appserver-io/build" : "~1.0",
-		"codeclimate/php-test-reporter" : "dev-master"
+		"appserver-io/server" : "^11.0",
+		"appserver-io/logger" : "^3.0",
+		"appserver-io-psr/socket" : "^2.0",
+		"appserver-io/concurrency" : "^0.4"
 	},
 	"bin" : [
 		"bin/dnsserver"

@@ -3,7 +3,7 @@
 [![Latest Stable Version](https://img.shields.io/packagist/v/appserver-io/dnsserver.svg?style=flat-square)](https://packagist.org/packages/appserver-io/dnsserver) 
  [![Total Downloads](https://img.shields.io/packagist/dt/appserver-io/dnsserver.svg?style=flat-square)](https://packagist.org/packages/appserver-io/dnsserver)
  [![License](https://img.shields.io/packagist/l/appserver-io/dnsserver.svg?style=flat-square)](https://packagist.org/packages/appserver-io/dnsserver)
- [![Build Status](https://img.shields.io/travis/appserver-io/dnsserver/master.svg?style=flat-square)](http://travis-ci.org/appserver-io/dnsserver)
+ [![Tests](https://github.com/appserver-io/dnsserver/actions/workflows/tests.yml/badge.svg)](https://github.com/appserver-io/dnsserver/actions/workflows/tests.yml)
  [![Code Coverage](https://img.shields.io/codeclimate/github/appserver-io/dnsserver.svg?style=flat-square)](https://codeclimate.com/github/appserver-io/dnsserver)
  [![Code Quality](https://img.shields.io/codeclimate/coverage/github/appserver-io/dnsserver.svg?style=flat-square)](https://codeclimate.com/github/appserver-io/dnsserver)
 
